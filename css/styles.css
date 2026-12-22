@@ -1289,3 +1289,18 @@ footer .footer-social a:hover {
   color: #1a1a1a;
   font-size: 0.95rem;
 }
+
+footer .footer-credit {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+footer .footer-credit a {
+  color: #ccc;
+  font-weight: 400;
+  text-decoration: underline;
+}
+
+footer .footer-credit a:hover {
+  color: white;
+}
